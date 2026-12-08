@@ -24,4 +24,4 @@ All tasks are constructed (symbolic editors, integer-sequence algebra, synthetic
 
 ## Source withdrawn (2026-12-08)
 The experiment source was removed from this repository in a later commit, under the CAIN IP policy. `SOURCE_WITHDRAWN.json` lists the SHA-256 of every withdrawn file; these match the hashes committed in each preregistration before the runs. The offline verifier still checks every result from the raw rows. Earlier commits in this repository's history still contain the source. Sealed copy: OMEGA-000002107.
-This repository's MANIFEST.json omits the `.github/` workflow files (repository plumbing, not evidence); the sealed copy's manifest lists them.
+This repository's MANIFEST.json omits the `.github/` workflow files and one Python bytecode cache file (`ksr115/__pycache__/…pyc`, a by-product of running the verifier, not evidence); the sealed copy's manifest lists them.
