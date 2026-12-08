@@ -1,0 +1,27 @@
+{
+ "schema": "cain43.ksr128.preregistration.v1",
+ "campaigns": [
+  "KSR-127",
+  "KSR-128"
+ ],
+ "created_utc": "2026-12-08T14:13:48Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "primary": {
+  "KSR-128": "K4: generation 5 vs generation 1 (does correction improve across generations); K14: vs the informed Bayes baseline",
+  "KSR-127": "K5: does the self-tuned search procedure beat a fixed one"
+ },
+ "sesoi": 0.02,
+ "tests": "two-sided paired t, unit = lineage (60 per salt), Holm over 15 tests per salt; SUPPORTED = CONFIRMED on both salts",
+ "pilot_disclosure": "Pilots of 6 lineages: agreement length moved from 5 to 3 terms because series algebra has no false claims at 5; the informed Bayes baseline was added after the first pilot because the plain one read positions at random.",
+ "human_interventions": "Written by the AI coding session: form of the policy (read order plus four numbers), read-error rate, budget, gates. Found by evolution: the read order and the numbers.",
+ "salt_commitments": [
+  "d8333bf48a1a3a4b7b26fe56fb5a0d73e66722acdd43d7e9cd49a5c72eb8984e",
+  "ecdf811e04d60da2d510492629c7ec1bdcfc28f6a396590d9dde7a24a4799871"
+ ],
+ "code": {
+  "run.py": "a8d1e0932aff6aace9b8b50b746662794d49b2e52dd7d4d287e2bfaacbd8d39d",
+  "../ksr116/engine.py": "5c77c0a4e3e58efd4a525ab92a2e3ca3a893daf4330acbf3517a65d5a6e610c0",
+  "../ksr116/lab.c": "803e2356c37f37790e4763829720d40ea1282fe874f9f029b6461291412eef23",
+  "../ksr115/analyse.py": "99c302e2614f20fa2964b8ccbe8c3458d1e3846db4ded3aa697e330f10f8b91d"
+ }
+}
