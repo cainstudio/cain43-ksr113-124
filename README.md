@@ -21,3 +21,6 @@ All tasks are constructed (symbolic editors, integer-sequence algebra, synthetic
 
 ## Files
 `ksrNNN/` holds frozen code, preregistration and raw results. `REGISTRY.json` lists all 119 claims with separate internal / offline / independent counters. `GATES.md` grades every owner acceptance gate (self-graded). `CORRECTIONS.md` records the corrections. `ksr117/` holds the 30-minute live research cycle (signed hash-chained records; live JSON at `/ksr-observatory.json` on the three CAIN sites).
+
+## Source withdrawn (2026-12-08)
+The experiment source was removed from this repository in a later commit, under the CAIN IP policy. `SOURCE_WITHDRAWN.json` lists the SHA-256 of every withdrawn file; these match the hashes committed in each preregistration before the runs. The offline verifier still checks every result from the raw rows. Earlier commits in this repository's history still contain the source. Sealed copy: OMEGA-000002107.

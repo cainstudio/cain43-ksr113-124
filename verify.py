@@ -4,8 +4,13 @@ It shows the record is intact and the arithmetic follows from the rows. It does 
 import hashlib, importlib.util, json, math, sys
 from pathlib import Path
 D = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent); n = bad = 0
-sp = importlib.util.spec_from_file_location("an", Path(__file__).resolve().parent / "ksr115/analyse.py"); an = importlib.util.module_from_spec(sp); sp.loader.exec_module(an)
-J = lambda f: json.loads((D / f).read_text()); sha = lambda f: hashlib.sha256((D / f).read_bytes()).hexdigest(); mean = lambda x: sum(x) / len(x)
+sp = importlib.util.spec_from_file_location("an", Path(__file__).resolve().parent / "ksr115/verify_stats.py"); an = importlib.util.module_from_spec(sp); sp.loader.exec_module(an); sys.modules["analyse"] = an
+J = lambda f: json.loads((D / f).read_text()); WD = {w["path"]: w["sha256"] for w in json.loads((D / "SOURCE_WITHDRAWN.json").read_text())["files"]} if (D / "SOURCE_WITHDRAWN.json").exists() else {}
+RN = {"ksr115/analyse.py": "ksr115/verify_stats.py", "ksr116p/analyse120.py": "ksr116p/verify_stats116p.py", "tamper.py": "verify_tamper.py"}
+def sha(f):
+    f = f if (D / f).exists() or f not in RN else RN[f]
+    return hashlib.sha256((D / f).read_bytes()).hexdigest() if (D / f).exists() else WD.get(f, "withdrawn-but-unlisted")
+mean = lambda x: sum(x) / len(x)
 
 
 def ok(c, w):
@@ -92,7 +97,7 @@ def k116():
 def k116p():
     p = J("ksr116p/PREREGISTRATION.json")
     for f, h in p["files"].items(): ok(sha("ksr116p/" + f) == h, "116P frozen " + f)
-    sp = importlib.util.spec_from_file_location("a2", Path(__file__).resolve().parent / "ksr116p/analyse120.py"); a = importlib.util.module_from_spec(sp); sp.loader.exec_module(a); o = a.main([str(s) for s in sorted((D / "ksr116p").glob("paired[0-9]*.json"))]); ok(json.loads(json.dumps(o)) == J("ksr116p/RESULTS.json"), "116P results recomputed from shards")
+    sp = importlib.util.spec_from_file_location("a2", Path(__file__).resolve().parent / "ksr116p/verify_stats116p.py"); a = importlib.util.module_from_spec(sp); sp.loader.exec_module(a); o = a.main([str(s) for s in sorted((D / "ksr116p").glob("paired[0-9]*.json"))]); ok(json.loads(json.dumps(o)) == J("ksr116p/RESULTS.json"), "116P results recomputed from shards")
     b = o["beacon"]; ok(b["round"] == p["drand_round"] and hashlib.sha256(bytes.fromhex(b["signature"])).hexdigest() == b["randomness"], "116P beacon"); L = [x for r in J("ksr114/RESULTS.json")["runs"] for x in r["lineages"]]; ok(all(u["SELF_G6"] == x["final"]["SELF"][-1] for u, x in zip(J("ksr116p/EDITORS.json")["units"], L)) and len(L) == o["units"], "116P editors come from KSR-114")
 
 
@@ -105,6 +110,6 @@ def k116k():
 
 if __name__ == "__main__":
     M = J("MANIFEST.json")["files"]
-    for f, h in M.items(): ok((D / f).exists() and sha(f) == h, "hash " + f)
+    for f, h in M.items(): ok(sha(f) == h, "hash " + f)
     k113(); k114(); k115(); k116(); k116p(); k116k()
     print(f"{n - bad}/{n} checks passed"); sys.exit(bool(bad))

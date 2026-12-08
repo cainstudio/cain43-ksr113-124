@@ -1,0 +1,77 @@
+{
+ "note": "Experiment source is private under the CAIN IP policy. Each file's SHA-256 is kept; the preregistrations committed to the same hashes before the runs. The statistics code is kept, renamed as verifiers, with unchanged contents.",
+ "files": [
+  {
+   "path": "ksr113/core.py",
+   "sha256": "90bd9878d5067f69280a12db3d65ebfd8123eb45492b0ffc59b40818d76b66af"
+  },
+  {
+   "path": "ksr113/run.py",
+   "sha256": "6dc218a1cee0c43f32fdb3965be24de833eb550c3e32935481e702801982c6a5"
+  },
+  {
+   "path": "ksr114/engine.c",
+   "sha256": "a75eaa1c2d541c25514420c206e4968180b50bb42c0a15f0b7436e0e0eff2019"
+  },
+  {
+   "path": "ksr114/lib.py",
+   "sha256": "533aba47738023fa32f271480eed75d1911bab433202e7ab00246408bd0f2aed"
+  },
+  {
+   "path": "ksr114/run.py",
+   "sha256": "2cea3d98d691fc040e1b9ab32c63a4139b59e98e649cd72998b6fbf0d3487b29"
+  },
+  {
+   "path": "ksr115/develop.py",
+   "sha256": "166f871569ccccd8264debf5f2363b4e0a2761011aeaeae4522933ee2f800af4"
+  },
+  {
+   "path": "ksr115/external_eval.py",
+   "sha256": "9c9b9da9ca4d4d0bd74fc4d0c558f2ad1761e095fabd725f6bcefd7a56574348"
+  },
+  {
+   "path": "ksr115/run_external.py",
+   "sha256": "5666319301f5bc41d4b67b5cf1c46a3e0de45920002d32403612fb69fd0a5f06"
+  },
+  {
+   "path": "ksr116/engine.py",
+   "sha256": "5c77c0a4e3e58efd4a525ab92a2e3ca3a893daf4330acbf3517a65d5a6e610c0"
+  },
+  {
+   "path": "ksr116/exam.py",
+   "sha256": "7bdb00b5ed5f811495ceb47822695f2d441a1a04e8099983f70578dd66ff2365"
+  },
+  {
+   "path": "ksr116/lab.c",
+   "sha256": "803e2356c37f37790e4763829720d40ea1282fe874f9f029b6461291412eef23"
+  },
+  {
+   "path": "ksr116/run.py",
+   "sha256": "8a1c3d9b1d3ffba1451edc9d5677a39bdc837cdbb574413c2f9795a74582172a"
+  },
+  {
+   "path": "ksr116k/run.py",
+   "sha256": "a8d1e0932aff6aace9b8b50b746662794d49b2e52dd7d4d287e2bfaacbd8d39d"
+  },
+  {
+   "path": "ksr116p/engine.c",
+   "sha256": "a75eaa1c2d541c25514420c206e4968180b50bb42c0a15f0b7436e0e0eff2019"
+  },
+  {
+   "path": "ksr116p/lib.py",
+   "sha256": "533aba47738023fa32f271480eed75d1911bab433202e7ab00246408bd0f2aed"
+  },
+  {
+   "path": "ksr116p/paired.py",
+   "sha256": "ac7c0cf7bb98ac28bc0d0087788b6995b4e2a88b47909c27ef1bad54d6740511"
+  },
+  {
+   "path": "ksr117/cycle.py",
+   "sha256": "5a0ce2f6a6fc7416fe320a1a3ff2c2591a2b4114214e9f4539453d9a46318cce"
+  },
+  {
+   "path": "ksr117/test_cycle.py",
+   "sha256": "a80e4bd49ef54225cdcc4772f06c9b7e4b72b7141b8c4af67a85802937c2c577"
+  }
+ ]
+}

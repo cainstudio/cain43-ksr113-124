@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: if [ -f MANIFEST.json ]; then python3 -I verify.py && python3 -I tamper.py; fi
+      - run: python3 -I verify.py . && python3 -I verify_tamper.py
