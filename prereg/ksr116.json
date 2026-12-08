@@ -1,0 +1,40 @@
+{
+ "schema": "cain43.ksr116.preregistration.v1",
+ "campaigns": [
+  "KSR-116",
+  "KSR-118",
+  "KSR-119",
+  "KSR-122",
+  "KSR-124"
+ ],
+ "created_utc": "2026-12-08T13:43:31Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "primary": {
+  "KSR-116": "D2: inherited self-found concepts vs no memory at equal total compute",
+  "KSR-118": "S8: evolved planner vs a human who stays in one deep area",
+  "KSR-119": "X2: zero-shot unitary",
+  "KSR-122": "F1: federation vs best isolated lineage (hindsight-selected on the exam, a hard baseline)",
+  "KSR-124": "K1: composed libraries vs the better half (same hindsight rule)"
+ },
+ "sesoi": 0.02,
+ "tests": "two-sided paired t, unit = lineage, Holm over all 32 tests per salt; SUPPORTED = CONFIRMED on both salts, PARTIAL = one",
+ "sample": {
+  "lineages": 60,
+  "planning": 40,
+  "salts": 2
+ },
+ "truth": "Arithmetic decides truth: the exam is 72 textbook sequences computed from their definitions in exam.py; discovery never reads it",
+ "pilot_disclosure": "Pilots showed inherited concepts at or below no memory, a human library above it, and the self-goal mechanism usually admitting nothing. The GOAL and META choosers, the third algebra, the composition arm and the explore-then-commit control were added after pilots and before this freeze. A focus control followed; explore-then-commit was weak because yields accelerate with effort.",
+ "human_interventions": "Written by the AI coding session: leaves, five operations, all chooser rules, planner form and its four numbers, the exam list. Found by the engine: which concepts exist, which conjectures survive, which are kept, planner settings.",
+ "salt_commitments": [
+  "87447fe852ccdb85c4dd9685e433b5fd1f7447f1aa4aadb74d713680ce1ef1ea",
+  "f1029febbb815821b70c2670463d6ff6b3cfc3c9948417098250f108d179043c"
+ ],
+ "code": {
+  "lab.c": "803e2356c37f37790e4763829720d40ea1282fe874f9f029b6461291412eef23",
+  "engine.py": "5c77c0a4e3e58efd4a525ab92a2e3ca3a893daf4330acbf3517a65d5a6e610c0",
+  "exam.py": "7bdb00b5ed5f811495ceb47822695f2d441a1a04e8099983f70578dd66ff2365",
+  "run.py": "8a1c3d9b1d3ffba1451edc9d5677a39bdc837cdbb574413c2f9795a74582172a",
+  "../ksr115/analyse.py": "99c302e2614f20fa2964b8ccbe8c3458d1e3846db4ded3aa697e330f10f8b91d"
+ }
+}

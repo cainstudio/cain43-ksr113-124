@@ -1,0 +1,38 @@
+{
+ "schema": "cain43.ksr113.preregistration.v1",
+ "campaign_id": "KSR-113",
+ "created_utc": "2026-12-08T12:05:00Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "question": "Can a regime learner that commits before feedback beat the KSR-112 detector and the strongest simple baselines on schedule structures it has not met, and does a self-adapting improver beat compute-matched non-recursive search or compound?",
+ "champion": "D_HEDGE",
+ "champion_disclosure": "Chosen after two pilots on salt pilotA that included the HELD families. Development score alone would have chosen E_EVOLVED (0.866 vs 0.858); the pilot showed E_EVOLVED does worse off-development. The UNSEEN families were written after pilot 1 and no policy was run on them before this freeze.",
+ "authorship": "All mechanisms and families were written by the AI coding session running this campaign from known mathematics (Bayesian online change-point detection, exponential forgetting, suffix matching, multiplicative weights). Only E_EVOLVED and the S2/S3 genomes are produced by automated search. No mathematical novelty is claimed.",
+ "sesoi": 0.05,
+ "tests": "two-sided paired t; unit = world (S1), lineage (S2, S3), seed (S0); Holm over all gated tests within a salt; a claim needs CONFIRMED on both salts",
+ "verdict_rule": "CONFIRMED on both salts = SUPPORTED; CONFIRMED on one = PARTIAL; otherwise NOT SUPPORTED",
+ "sample": {
+  "S0_seeds": 48,
+  "S1_worlds_per_family": 240,
+  "S2_lineages": 48,
+  "S3_lineages": 48
+ },
+ "baseline_rule": "best human baseline is picked on the evaluated data itself, which favours the baseline",
+ "exploratory": [
+  "S4 real execution traces (seen in the pilots)",
+  "recovery and false-confidence tables"
+ ],
+ "exclusions": "none; one execution per salt; crashes before output are reported as deviations",
+ "salt_commitments": [
+  "5b2bc74b660e7c86e60aeb676fab9c6e5e86c8587790a074167277c623f0a69c",
+  "70ea85adc1d04d86b06480558a1ff393885656e0c77de0f9b6c3aa904cea13ba"
+ ],
+ "code": {
+  "core.py": "90bd9878d5067f69280a12db3d65ebfd8123eb45492b0ffc59b40818d76b66af",
+  "run.py": "6dc218a1cee0c43f32fdb3965be24de833eb550c3e32935481e702801982c6a5",
+  "../ksr112/ksr112.py": "35179ae7ce363d4ce26f9d2f31fef036c5bebb8cb8bf0ca874bf85a0089eca6b"
+ },
+ "pilots": {
+  "PILOT1.json": "5f1351cc96600d17bffa5ad527bf83f0a0fe950295cd7295654b8d93bc144804",
+  "PILOT2.json": "dc282f25aafb9513588340449ba5191342da82cd65b4d41e525a71370da5fbf8"
+ }
+}

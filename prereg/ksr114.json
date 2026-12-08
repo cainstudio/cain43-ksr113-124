@@ -1,0 +1,45 @@
+{
+ "schema": "cain43.ksr114.preregistration.v1",
+ "campaign_id": "KSR-114",
+ "created_utc": "2026-12-08T12:32:11Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "question": "Does an editor program that edits itself become better at inventing editors (E), beyond becoming better at tasks (U), under matched compute?",
+ "primary": "R1: E(generation-6 self-edited editor) - E(frozen predecessor editor). P1 is the same test for the proven-seat mechanism added after pilot 1.",
+ "definitions": {
+  "U": "mean normalised result of the editor on held-out tasks",
+  "E": "U of the editor selected after 24 evaluations in which the tested editor does all the editing, from the same weak start, mean of 3 repeats"
+ },
+ "sesoi": 0.02,
+ "tests": "two-sided paired t, unit = lineage, Holm over all 22 tests per salt; SUPPORTED = CONFIRMED on both salts, PARTIAL = one",
+ "sample": {
+  "lineages": 72,
+  "collective": 36,
+  "generations": 6,
+  "salts": 2
+ },
+ "domains": {
+  "development": [
+   "BOOL",
+   "ARITH"
+  ],
+  "transfer": [
+   "PERM",
+   "BITS"
+  ]
+ },
+ "pilot_disclosure": "Pilot 1 (12 lineages): self-editing was worse than the frozen editor (-0.032) and E did not rise. SELF_PROVEN was added in response and only smoke-tested on 2 lineages. SESOI 0.02 because the whole range from weak to best simple operator is about 0.11.",
+ "authorship": "The edit language, its primitives, the domains and the proven-seat rule were written by the AI coding session. The search composes unbounded trees from those primitives; it does not create new primitives. Self-applicable editing is known prior art (meta-genetic programming, Schmidhuber 1987; autoconstructive evolution).",
+ "salt_commitments": [
+  "1fb9554957725e62afd2d4158cd92f217a168229405a17fea6667f15571cd8e6",
+  "e7199319e392234c7127eda5abeb62e064d12148f1cda38c2591289b909c79a1"
+ ],
+ "code": {
+  "engine.c": "a75eaa1c2d541c25514420c206e4968180b50bb42c0a15f0b7436e0e0eff2019",
+  "lib.py": "533aba47738023fa32f271480eed75d1911bab433202e7ab00246408bd0f2aed",
+  "run.py": "2cea3d98d691fc040e1b9ab32c63a4139b59e98e649cd72998b6fbf0d3487b29"
+ },
+ "pilots": {
+  "PILOT1.json": "afb1b0a15ce210b8593bc61a90c02e710e411dfdcb0135fa81fc09f8853aa76f",
+  "PILOT2_smoke.json": "ca2e58bed624c41a21651063445a788a9a8fcb26498e29091369a3f9d0b387a5"
+ }
+}
