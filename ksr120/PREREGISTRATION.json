@@ -1,0 +1,31 @@
+{
+ "schema": "cain43.ksr120.preregistration.v1",
+ "campaigns": [
+  "KSR-120",
+  "KSR-125",
+  "KSR-126",
+  "KSR-133"
+ ],
+ "created_utc": "2026-12-08T14:01:18Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "drand_chain": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+ "drand_round": 6710272,
+ "drand_round_expected_utc": "2026-12-08T14:13:00Z",
+ "sesoi": 0.02,
+ "statistics": "two-sided paired t, Holm over all tests in the file, one beacon (no second salt)",
+ "files": {
+  "EDITORS.json": "0f20a314f554ef7b4f555a9f4d6c049bd3d677b34380124765805270f0045bd7",
+  "engine.c": "a75eaa1c2d541c25514420c206e4968180b50bb42c0a15f0b7436e0e0eff2019",
+  "lib.py": "533aba47738023fa32f271480eed75d1911bab433202e7ab00246408bd0f2aed",
+  "paired.py": "ac7c0cf7bb98ac28bc0d0087788b6995b4e2a88b47909c27ef1bad54d6740511",
+  "analyse120.py": "b8f3ab5a44244d94ab508728667c926e5f7ade7053ffab3dc2c62610c0cc6658"
+ },
+ "units": 144,
+ "budget": 24,
+ "primary": {
+  "KSR-120/125/133": "E1: sixth-generation editor vs original editor, same three targets, same budget, same seeds",
+  "KSR-126": "B1: design simplified using KSR-114 evidence vs the full design"
+ },
+ "acceleration": "E9 = (G6-G3)-(G3-G1); acceleration is claimed only if E9 and E1 are both CONFIRMED",
+ "disclosure": "KSR-114 already found E1 null with one target; this is a test on fresh seeds and two new targets. KSR-114 showed no-diagnosis-no-memory scoring highest, which is why B1 exists. One local smoke unit was run. A multi-generation architecture designer is not tested."
+}

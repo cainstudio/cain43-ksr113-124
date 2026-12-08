@@ -1,0 +1,17 @@
+{
+ "schema": "cain43.ksr115.preregistration.v1",
+ "campaign": "KSR-115",
+ "created_utc": "2026-12-08T14:01:18Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "drand_chain": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+ "drand_round": 6710272,
+ "drand_round_expected_utc": "2026-12-08T14:13:00Z",
+ "sesoi": 0.02,
+ "statistics": "two-sided paired t, Holm over all tests in the file, one beacon (no second salt)",
+ "editors_sha256": "a4af87f31ee7aa1deb13da60cd4b6c436e19ecf1422937c2ce5c1da27e9e55f1",
+ "evaluator_sha256": "9c9b9da9ca4d4d0bd74fc4d0c558f2ad1761e095fabd725f6bcefd7a56574348",
+ "analysis_sha256": "99c302e2614f20fa2964b8ccbe8c3458d1e3846db4ded3aa697e330f10f8b91d",
+ "budget": 1000,
+ "primary": "X1: sixth-generation self-made editor vs editor built by the fixed editor at the same compute",
+ "disclosure": "Evaluator committed at 47fc35028 before the KSR-114 sealed editors existed. KSR-114 results (self-editing did not beat the fixed editor) were known at this freeze. RSI-Exam not run."
+}

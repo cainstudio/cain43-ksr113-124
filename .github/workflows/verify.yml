@@ -1,0 +1,9 @@
+name: verify
+on: { push: {}, workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: if [ -f MANIFEST.json ]; then python3 -I verify.py && python3 -I tamper.py; fi
